@@ -90,7 +90,7 @@ request, when needed.
 
 - **Aalto University:** GIS-E6020 Special course in Geoinformatics or GIS-E4030 GIS Development
 - **University of Helsinki:** `GEOG-328-9 Geospatial challenge camp <https://studies.helsinki.fi/courses/course-unit/otm-571d1d55-40c2-4199-a9b0-344c68f9837a>`__
-- **University of Turku:** `MAAN7839 Geospatial Data Challenge Campaign <https://studies.helsinki.fi/courses/course-unit/otm-571d1d55-40c2-4199-a9b0-344c68f9837a>`__
+- **University of Turku:** `MAAN7839 Geospatial Data Challenge Campaign <https://opas.peppi.utu.fi/fi/opintojakso/MAAN7839/20477?period=2024-2027>`__
 
 Please contact the person in charge of the course you have included in your study plan to receive validation for the credits.
 
