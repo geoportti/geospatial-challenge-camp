@@ -41,8 +41,8 @@ Both Midterm event days will be held at Axelia II at Turku Startup Hub (Agricola
      var venue = {
        name: 'Axelia II, Turku Startup Hub',
        address: 'Agricolankatu 4, 20520 Turku',
-       lat: 60.2296933,,
-       lon: 20.9471161,
+       lat: 60.4550656,
+       lon: 22.2785421,
      };
 
      var map = L.map('grd-venue-map', { dragging: !L.Browser.mobile }).setView([venue.lat, venue.lon], 16);
