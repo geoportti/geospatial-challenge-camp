@@ -1,8 +1,8 @@
 Programme
 ============
 
-During the kick-off opening session (DAY 1) the theme **Sustainable Mobility and Transportation** will be presented. 
-The partners of the camp will present their perspectives and introduce their challenges
+During the kick-off, the overall camp theme will be presented, camp participants will meet challenge owners, and create teams 
+in which they will work during the camp.
 
 ..
     .. admonition:: Partner's presentations!
@@ -31,64 +31,87 @@ The partners of the camp will present their perspectives and introduce their cha
 
                                 👉 Confirm your participation here!
 
+
+
 Detailed schedule
 ------------------
 Refresh this website with *Ctrl + F5* for new updates.
 
-.. raw:: html
+The detailed schedule will be available closer to the event.
 
-    <div>
-        <iframe src="https://docs.google.com/document/d/e/2PACX-1vSNpzCsYFDP31ps_liZmytk55Qz2k5Ma8GVHr_o42EDCVHxWbb-u4KXHK5RgjbpyA/pub?embedded=true"
-            frameborder=0 
-            width="900" 
-            height="2000"
-            allowfullscreen="true"  
-            mozallowfullscreen="true" 
-            webkitallowfullscreen="true">
-        </iframe>
-    </div>
+.. .. raw:: html
+
+..    <div>
+..        <iframe src="https://docs.google.com/document/d/e/2PACX-1vSNpzCsYFDP31ps_liZmytk55Qz2k5Ma8GVHr_o42EDCVHxWbb-u4KXHK5RgjbpyA/pub?embedded=true"
+..            frameborder=0 
+..            width="900" 
+..            height="2000"
+..            allowfullscreen="true"  
+..            mozallowfullscreen="true" 
+..            webkitallowfullscreen="true">
+..        </iframe>
+..    </div>
 
 
 Venues
 ==================
-Kick-off DAY 1 (Thursday) will be held at the **University of Helsinki, 
-Porthania Building, room Urbarium P114 (1st floor)**, Yliopistonkatu 3, 00170 Helsinki
+Both Kick-off days will be held at Urban3 (building 3, 2nd floor) at Maria 01 (Lapinlahdenkatu 16, 00180 Helsinki) in Helsinki.
 
 .. raw:: html
 
-    <div>
+   <hr>
 
-    <hr>
-        <iframe 
-        src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJjWxNe84LkkYRBL8RrNBKOxk&key=AIzaSyAZuzkPiFYjv5HyIrAf5Nnq4QicmQQ4hB8"
-        width="100%" 
-        height="500" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy" 
-        referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-    <hr>
+   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-    </div>
+   <style>
+     #grd-venue-map {
+       height: 450px; max-width: 700px; border: 1px solid #ccc;
+       position: relative; z-index: 0;
+     }
+     @media (max-width: 480px) { #grd-venue-map { height: 320px; } }
+     .grd-copy { cursor: pointer; padding: 2px 4px; margin-left: 4px; vertical-align: middle; color: #555; }
+     .grd-copy svg { pointer-events: none; }
+   </style>
 
-Kick-off DAY 2 (Friday) will be held at the **University of Helsinki, 
-Main Building, room Studium 1 (3rd floor)**, Fabianinkatu 33, 00170 Helsinki
+   <div id="grd-venue-map"></div>
 
-.. raw:: html
+   <script>
+     // Edit venue here
+     var venue = {
+       name: 'Urban3 (building 3, 2nd floor), Maria 01',
+       address: 'Lapinlahdenkatu 16, 00180 Helsinki',
+       lat: 60.1670,
+       lon: 24.9190,
+     };
 
-    <div>
+     var map = L.map('grd-venue-map', { dragging: !L.Browser.mobile }).setView([venue.lat, venue.lon], 16);
 
-    <hr>
-        <iframe 
-        src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJKT2MXs4LkkYRHoyY_CF4IuU&key=AIzaSyAZuzkPiFYjv5HyIrAf5Nnq4QicmQQ4hB8"
-        width="100%" 
-        height="500" 
-        style="border:0" 
-        loading="lazy" 
-        allowfullscreen=""
-        referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-    <hr>
+     var streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+       maxZoom: 19,
+       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+     }).addTo(map);
+     var satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+       maxZoom: 19,
+       attribution: 'Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics',
+     });
+     L.control.layers({ 'Map': streets, 'Satellite': satellite }).addTo(map);
 
-    </div>
+     var copyIcon = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+     function grdCopyAddress(button) {
+       navigator.clipboard.writeText(venue.address);
+       button.textContent = '✓';
+       setTimeout(function () { button.innerHTML = copyIcon; }, 1500);
+     }
+
+     var marker = L.marker([venue.lat, venue.lon]).addTo(map).bindPopup(
+       '<b>' + venue.name + '</b><br>' + venue.address +
+       '<button type="button" class="grd-copy" title="Copy address" aria-label="Copy address" ' +
+         'onclick="grdCopyAddress(this)">' + copyIcon + '</button><br>' +
+       '<a target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=' + venue.lat + ',' + venue.lon + '">' +
+         'Get directions (Google Maps)</a>'
+     );
+     if (window.innerWidth > 600) marker.openPopup();
+   </script>
+
+   <hr>

@@ -1,57 +1,84 @@
 Programme
 ============
 
-The **Final Event of Geospatial Challenge Camp (GCC) 2026** takes place on **May 11, 2026 at 13:00–17:00** 
-at the University of Helsinki, Porthania Building, room PIII (1st floor).
+During the Final event, teams pitch their solutions to a broader audience of geospatial experts in Finland.
 
 During the event, teams will present their solutions to challenges in the **Mobility and Transportation** sector.
 
-The Final Event is part of the `Geoinformatics Research Days 2026 <https://geoinformaticsdays.geoportti.fi/en/latest/>`__. 
+The Final Event is part of the `Geoinformatics Research Days 2027 <https://geoinformaticsdays.geoportti.fi/en/latest/>`__. 
 All GCC participants are encouraged to attend the full programme.
 
-.. attention::
+.. .. attention::
 
-    Register `here <https://geoinformaticsdays.geoportti.fi/en/latest/#event-registration>`__!
+..    Register `here <https://geoinformaticsdays.geoportti.fi/en/latest/#event-registration>`__!
 
 
 Detailed schedule
 --------------------
 Refresh this website with *Ctrl + F5* for new updates.
 
-.. UPDATE
+The detailed schedule will be available closer to the event.
 
-.. raw:: html
-
-    <div>
-        <iframe src="https://docs.google.com/document/d/e/2PACX-1vQl2VRzr_WX0V3-0HuHEUC7-ugYN0DBAfwQ9wvu_RfJjKDFvH-vLnytCN3DQ4idRA/pub?embedded=true" 
-            frameborder=0 
-            width="900" 
-            height="900" 
-            allowfullscreen="true"  
-            mozallowfullscreen="true" 
-            webkitallowfullscreen="true">
-        </iframe>
-    </div>
 
 Venue's location
 ==================
-The Final event will be held at **University of Helsinki, 
-Porthania Building, room PIII (1st floor)**, Yliopistonkatu 3, 00170 Helsinki
+The Final event will be held at the Main Building at the University of Helsinki (Fabianinkatu 33, 00170 Helsinki) in Helsinki.
 
 .. raw:: html
 
-    <div>
+   <hr>
 
-    <hr>
-        <iframe 
-        src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJjWxNe84LkkYRBL8RrNBKOxk&key=AIzaSyAZuzkPiFYjv5HyIrAf5Nnq4QicmQQ4hB8"
-        width="100%" 
-        height="500" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy" 
-        referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-    <hr>
+   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-    </div>
+   <style>
+     #grd-venue-map {
+       height: 450px; max-width: 700px; border: 1px solid #ccc;
+       position: relative; z-index: 0;
+     }
+     @media (max-width: 480px) { #grd-venue-map { height: 320px; } }
+     .grd-copy { cursor: pointer; padding: 2px 4px; margin-left: 4px; vertical-align: middle; color: #555; }
+     .grd-copy svg { pointer-events: none; }
+   </style>
+
+   <div id="grd-venue-map"></div>
+
+   <script>
+     // Edit venue here
+     var venue = {
+       name: 'University of Helsinki – Main Building',
+       address: 'Fabianinkatu 33, 00170 Helsinki',
+       lat: 60.169490,
+       lon: 24.949412,
+     };
+
+     var map = L.map('grd-venue-map', { dragging: !L.Browser.mobile }).setView([venue.lat, venue.lon], 16);
+
+     var streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+       maxZoom: 19,
+       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+     }).addTo(map);
+     var satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+       maxZoom: 19,
+       attribution: 'Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics',
+     });
+     L.control.layers({ 'Map': streets, 'Satellite': satellite }).addTo(map);
+
+     var copyIcon = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+     function grdCopyAddress(button) {
+       navigator.clipboard.writeText(venue.address);
+       button.textContent = '✓';
+       setTimeout(function () { button.innerHTML = copyIcon; }, 1500);
+     }
+
+     var marker = L.marker([venue.lat, venue.lon]).addTo(map).bindPopup(
+       '<b>' + venue.name + '</b><br>' + venue.address +
+       '<button type="button" class="grd-copy" title="Copy address" aria-label="Copy address" ' +
+         'onclick="grdCopyAddress(this)">' + copyIcon + '</button><br>' +
+       '<a target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=' + venue.lat + ',' + venue.lon + '">' +
+         'Get directions (Google Maps)</a>'
+     );
+     if (window.innerWidth > 600) marker.openPopup();
+   </script>
+
+   <hr>

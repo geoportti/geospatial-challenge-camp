@@ -10,10 +10,12 @@ Working closely with mentors and societal stakeholders, participants co-create s
 Through this process, you will develop your skills in teamwork, innovation, and stakeholder collaboration while learning to apply digital and spatial 
 technologies for real-world impact.
 
-The course starts with a two-day kickoff event in the Helsinki region, includes a two-day midterm seminar in Turku, and concludes with 
-a public final event in Helsinki where teams present their solutions to stakeholders, peers, and the wider geospatial community. 
-**Participants are expected to attend all on-site events in person and take part in weekly online mentoring meetings on Mondays from 14:00 
-to 16:00**, while additional teamworking time is organized independently by each team.
+The course starts with a two-day kickoff event in the Helsinki region, includes a two-day midterm seminar in Turku, and concludes with a public final 
+event in Helsinki where teams present their solutions to stakeholders, peers, and the wider geospatial community. **Participants are expected to attend 
+all on-site events in person and take part in weekly online mentoring meetings on Mondays from 14:00 to 16:00** (except for calendar week 13, the weekly 
+online meeting will be held on Wednesday 31 March 2027 from 14:00 to 16:00, due to the national holiday, Easter Monday, in that week), while additional 
+teamworking time is organized independently by each team.
+
 
 Apply to participate
 ========================
@@ -80,10 +82,19 @@ By participating in this course, you will:
 Credits
 ========================
 
-Active participation in the physical on-site events and weekly online meetings and completion of the course are worth 5 ECTS. PhD and MSc students will 
-receive credits from their respective home institutions. Participants are expected to double-check the credit arrangements with their home institutions 
-prior to taking part in the challenge camp. Students not enrolled in a PhD or MSc programme should discuss the credit arrangements with the Challenge 
-Camp staff prior to registration.
+**Active participation in the physical on-site events and weekly online meetings and completion of the course are worth 5 ECTS.** PhD and MSc students will receive credits from their 
+respective home institutions. All the participants will receive a participation certificate of completion, and other forms of validation for the 5ECTS are available on 
+request, when needed.
+
+**For participants from the organizing Finnish universities, the credits are registered with the following course codes after completing the camp:**
+
+- **Aalto University:** GIS-E6020 Special course in Geoinformatics or GIS-E4030 GIS Development
+- **University of Helsinki:** `GEOG-328-9 Geospatial challenge camp <https://studies.helsinki.fi/courses/course-unit/otm-571d1d55-40c2-4199-a9b0-344c68f9837a>`__
+- **University of Turku:** `MAAN7839 Geospatial Data Challenge Campaign <https://studies.helsinki.fi/courses/course-unit/otm-571d1d55-40c2-4199-a9b0-344c68f9837a>`__
+
+Please contact the person in charge of the course you have included in your study plan to receive validation for the credits.
+
+**Participants from other universities or organizations** are expected to double-check the credit arrangements with their home organization prior to taking part in the challenge camp.
 
 Previous experiences
 ========================
