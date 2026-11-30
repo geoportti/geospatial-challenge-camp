@@ -4,12 +4,14 @@ Full schedule
 The Challenge Camp runs from February to May and includes three on-site events:
 
 - **Kick-off: 22–23 February 2027**, Urban3, Maria 01, Helsinki
-- **Midterm event: 17-18 March 2027**, University of Turku, Turku
+- **Midterm event: 17-18 March 2027**, Turku Startup Hub, Turku
 - **Final event: 11 May 2027**,  Main Building, University of Helsinki, Helsinki
 
-In addition to the on-site events, participants will have **weekly online mentoring sessions on Mondays from 
-14:00 to 16:00**, starting once groups have been formed and begin working on their challenges. These online sessions provide 
-guidance, feedback, and collaboration opportunities, complementing the independent work required throughout the course.
+In addition to the on-site events, participants will **have weekly online mentoring sessions on Mondays from 14:00 to 16:00** 
+(except for calendar week 13, the weekly online meeting will be held on Wednesday 31 March 2027 from 14:00 to 16:00, due to the 
+national holiday, Easter Monday, in that week), starting once groups have been formed and begin working on their challenges. 
+These online sessions provide guidance, feedback, and collaboration opportunities, complementing the independent work required 
+throughout the course. Additional teamworking time is organized independently by each team.
 
 .. raw:: html 
 
@@ -55,6 +57,7 @@ The course runs for 12 weeks with the following phases and structure:
       - **Ideation/prototyping**:
           * Rapid ideation of solutions, testing data and tools
           * Presentation of the solution ideas and feedback
+          * **NOTE!** Week 6 weekly online meeting will be held on Wednesday 31 March 2027 from 14:00 to 16:00, due to the national holiday, Easter Monday
 
     * - Weeks 7-9
       - **Solution building**:

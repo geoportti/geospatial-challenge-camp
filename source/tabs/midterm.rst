@@ -1,74 +1,77 @@
 Programme
 ============
 
-During the Midterm meeting of the **Geospatial Challenge Camp 2026** the teams will present the
-prototyping phase of their ideas for **Mobility and Transportation**. 
-Also, the teams will start working on their *Project Plan* for the solution implementation next to their mentors.
-
-..
-    .. admonition:: Group's presentations!
-
-            - Find the presentation of the groups in *Materials & Info* section here:
-
-..            .. button-link:: tabs/materials/mid_term_presentations.html
-                    :color: primary
-                    :shadow:
-                    :align: center
-
-                    👉 Online presentations
-..
-    .. admonition:: Confirmation!
-
-            - You can confirm your participation using the next form:
-
-..            .. button-link:: https://docs.google.com/forms/d/e/1FAIpQLSev0BpWInUDxThUICMVLvb00EBnmvAnTmqALwGXwEKXeQHtzA/viewform
-                    :color: primary
-                    :shadow:
-                    :align: center
-
-                    👉 Registration form!
-
+During the midterm event, teams will present the progress of their teamwork thus far. 
+The teams will also draft a project plan for the rest of the camp.
 
 
 Detailed schedule
 ------------------
 Refresh this website with *Ctrl + F5* for new updates.
 
-.. UPDATE
-
-.. raw:: html
-
-    <div>
-        <iframe src="https://docs.google.com/document/d/e/2PACX-1vQGhIZt8nSkEhPvSCZwX3gsiMM7WwSuFxkTzwGZmp611HCtjO6ho9UTS9ocZL519K_U7Z8KdO3PMvnt/pub?embedded=true"
-            frameborder=0 
-            width="900" 
-            height="1000" 
-            allowfullscreen="true"  
-            mozallowfullscreen="true" 
-            webkitallowfullscreen="true">
-        </iframe>
-    </div>
+The detailed schedule will be available closer to the event.
 
 
 Venues' location
 ===========================
 
-- The location of the event is **Enterpreneurial Hub Konttori, Hämeenkatu 9, 20500 Turku**
+Both Midterm event days will be held at Axelia II at Turku Startup Hub (Agricolankatu 4, 20520 Turku) in Turku.
 
 .. raw:: html
 
-    <div>
+   <hr>
 
-    <hr>
-    <iframe
+   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3787.8803197056864!2d22.278714826271496!3d60.45286024734463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468c76e567d3e937%3A0x4f1b321cc4db7812!2sH%C3%A4meenkatu%209%2C%2020500%20Turku!5e0!3m2!1sfi!2sfi!4v1742891423096!5m2!1sfi!2sfi"
-    width="100%"
-    height="500"
-    style="border:0;"
-    allowfullscreen=""
-    loading="lazy"
-    referrerpolicy="no-referrer-when-downgrade">
+   <style>
+     #grd-venue-map {
+       height: 450px; max-width: 700px; border: 1px solid #ccc;
+       position: relative; z-index: 0;
+     }
+     @media (max-width: 480px) { #grd-venue-map { height: 320px; } }
+     .grd-copy { cursor: pointer; padding: 2px 4px; margin-left: 4px; vertical-align: middle; color: #555; }
+     .grd-copy svg { pointer-events: none; }
+   </style>
 
-    </iframe>
-    <hr>
+   <div id="grd-venue-map"></div>
+
+   <script>
+     // Edit venue here
+     var venue = {
+       name: 'Axelia II, Turku Startup Hub',
+       address: 'Agricolankatu 4, 20520 Turku',
+       lat: 60.45511058933183,
+       lon: 22.28104732496506,
+     };
+
+     var map = L.map('grd-venue-map', { dragging: !L.Browser.mobile }).setView([venue.lat, venue.lon], 16);
+
+     var streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+       maxZoom: 19,
+       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+     }).addTo(map);
+     var satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+       maxZoom: 19,
+       attribution: 'Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics',
+     });
+     L.control.layers({ 'Map': streets, 'Satellite': satellite }).addTo(map);
+
+     var copyIcon = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+     function grdCopyAddress(button) {
+       navigator.clipboard.writeText(venue.address);
+       button.textContent = '✓';
+       setTimeout(function () { button.innerHTML = copyIcon; }, 1500);
+     }
+
+     var marker = L.marker([venue.lat, venue.lon]).addTo(map).bindPopup(
+       '<b>' + venue.name + '</b><br>' + venue.address +
+       '<button type="button" class="grd-copy" title="Copy address" aria-label="Copy address" ' +
+         'onclick="grdCopyAddress(this)">' + copyIcon + '</button><br>' +
+       '<a target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=' + venue.lat + ',' + venue.lon + '">' +
+         'Get directions (Google Maps)</a>'
+     );
+     if (window.innerWidth > 600) marker.openPopup();
+   </script>
+
+   <hr>

@@ -84,10 +84,10 @@ Contact us
 
         For questions or further information, please contact us by email at **geospatial-challenge@utu.fi**
 
-.. Partners and Sponsors
-.. ================
+Partners and Sponsors
+================
 
-.. .. figure:: _static/logos/partners_sponsors_logo.png
+.. figure:: _static/partners_sponsors.png
 
 Organizers
 =============
@@ -103,3 +103,6 @@ Organizers
    Partners <tabs/partners>
    Researchers and Students <tabs/researchers>
    Schedule <tabs/schedule>
+   Kick-off <tabs/kick_off>
+   Midterm event <tabs/midterm>
+   Final event <tabs/final_event>
