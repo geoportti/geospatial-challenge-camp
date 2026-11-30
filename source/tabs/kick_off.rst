@@ -4,34 +4,6 @@ Programme
 During the kick-off, the overall camp theme will be presented, camp participants will meet challenge owners, and create teams 
 in which they will work during the camp.
 
-..
-    .. admonition:: Partner's presentations!
-
-        - Find the presentation of this past event in our *Materials & Info* section here:
-
-..                        .. button-link:: tabs/materials/opening_first_day.html
-                                :color: primary
-                                :shadow:
-                                :align: center
-
-                                👉 Online presentations
-
-
-..
-    .. admonition:: Confirmation!
-
-        - This confirmation is needed for the *General public* to participate the opening event
-        - Venue at A Grid: `room A108b and room A111a (Aalto University, Otakaari 5) <kick_off.html#venue-s-location>`_
-        - **Deadline** by Friday 22nd September noon
-
-..                        .. button-link:: https://forms.gle/9re4Gc82XVsNMdKY6
-                                :color: primary
-                                :shadow:
-                                :align: center
-
-                                👉 Confirm your participation here!
-
-
 
 Detailed schedule
 ------------------
@@ -81,8 +53,8 @@ Both Kick-off days will be held at Urban3 (building 3, 2nd floor) at Maria 01 (L
      var venue = {
        name: 'Urban3 (building 3, 2nd floor), Maria 01',
        address: 'Lapinlahdenkatu 16, 00180 Helsinki',
-       lat: 60.1670,
-       lon: 24.9190,
+       lat: 60.1670381,
+       lon: 24.9228845,
      };
 
      var map = L.map('grd-venue-map', { dragging: !L.Browser.mobile }).setView([venue.lat, venue.lon], 16);

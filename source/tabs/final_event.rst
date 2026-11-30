@@ -3,8 +3,6 @@ Programme
 
 During the Final event, teams pitch their solutions to a broader audience of geospatial experts in Finland.
 
-During the event, teams will present their solutions to challenges in the **Mobility and Transportation** sector.
-
 The Final Event is part of the `Geoinformatics Research Days 2027 <https://geoinformaticsdays.geoportti.fi/en/latest/>`__. 
 All GCC participants are encouraged to attend the full programme.
 

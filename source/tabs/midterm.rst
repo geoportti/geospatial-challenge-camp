@@ -3,29 +3,6 @@ Programme
 
 During the midterm event, teams will present the progress of their teamwork thus far. 
 The teams will also draft a project plan for the rest of the camp.
-..
-    .. admonition:: Group's presentations!
-
-            - Find the presentation of the groups in *Materials & Info* section here:
-
-..            .. button-link:: tabs/materials/mid_term_presentations.html
-                    :color: primary
-                    :shadow:
-                    :align: center
-
-                    👉 Online presentations
-..
-    .. admonition:: Confirmation!
-
-            - You can confirm your participation using the next form:
-
-..            .. button-link:: https://docs.google.com/forms/d/e/1FAIpQLSev0BpWInUDxThUICMVLvb00EBnmvAnTmqALwGXwEKXeQHtzA/viewform
-                    :color: primary
-                    :shadow:
-                    :align: center
-
-                    👉 Registration form!
-
 
 
 Detailed schedule
@@ -64,8 +41,8 @@ Both Midterm event days will be held at Axelia II at Turku Startup Hub (Agricola
      var venue = {
        name: 'Axelia II, Turku Startup Hub',
        address: 'Agricolankatu 4, 20520 Turku',
-       lat: 60.4520,
-       lon: 22.2960,
+       lat: 60.455063,
+       lon: 22.2811117,
      };
 
      var map = L.map('grd-venue-map', { dragging: !L.Browser.mobile }).setView([venue.lat, venue.lon], 16);
