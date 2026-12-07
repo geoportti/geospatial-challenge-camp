@@ -1,4 +1,7 @@
 import os
+import sys
+
+sys.path.insert(0, os.path.abspath('_ext'))
 
 # Configuration file for the Sphinx documentation builder.
 #
@@ -25,6 +28,7 @@ extensions = [
     'IPython.sphinxext.ipython_directive',
     'sphinx_design',
     "sphinx_carousel.carousel",
+    "venue_map",
     # 'myst_nb',
     # 'jupyter_sphinx',
     # 'sphinx_tabs.tabs',
