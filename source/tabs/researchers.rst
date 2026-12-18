@@ -21,7 +21,7 @@ Apply to participate
 ========================
 Submit a brief motivation letter and your relevant background. Up to 30 participants will be accepted and notified 
 once the review process is complete. Applications are open until 31 January 2027. All selected participants will 
-receive a confirmation email by 7 January 2027.
+receive a confirmation email by 7 February 2027.
     
 .. attention::
 
@@ -64,7 +64,7 @@ Target audience and prerequisites
     .. grid-item-card:: :fas:`person` Places available
 
         Up to **30 researchers and students** will be accepted to the Geospatial Challenge Camp. Applications are open until 31 January 2027. 
-        All selected participants will receive a confirmation email by 7 January 2027.
+        All selected participants will receive a confirmation email by 7 February 2027.
 
 
 
